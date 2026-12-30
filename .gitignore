@@ -1,0 +1,17 @@
+# 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+
+# Claude Code 本地配置
+.claude/
+
+# 环境变量 / 密钥
+.env
+.env.*
